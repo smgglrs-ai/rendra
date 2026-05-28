@@ -118,6 +118,13 @@ cargo test --workspace
 Full design specification: `docs/DESIGN.md`
 Implementation plan: `docs/IMPLEMENTATION-PLAN.md`
 
+## Part of the Rust AI Stack
+
+- UI library: [smgglrs-ai/rendra-ui](https://github.com/smgglrs-ai/rendra-ui) (separate repo)
+- AG-UI widget: [smgglrs-ai/rendra-ag-ui](https://github.com/smgglrs-ai/rendra-ag-ui)
+- AI gateway: [smgglrs-ai/smgglrs](https://github.com/smgglrs-ai/smgglrs)
+- Architecture: [smgglrs-ai/rust-ai-stack](https://github.com/smgglrs-ai/rust-ai-stack)
+
 ## What's Next (v2 candidates)
 
 See the Non-Goals section of the design spec for deferred features:
